@@ -1,0 +1,24 @@
+{
+  "name": "quizgen-pro",
+  "version": "1.0.0",
+  "description": "AI-Powered Quiz Generator with Netlify Functions",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.12.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0",
+    "vite": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KAVYA-29-ai/QUIZ-GENERATOR"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
